@@ -1,0 +1,63 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4439614360720044520
+  },
+  "m_Name": "MovieBundleBuildData",
+  "totalbyte": 23105056,
+  "movieBundleDatas": [
+    {
+      "index": 0,
+      "usmFileName": "link2_sapling-001.usm.bytes"
+    },
+    {
+      "index": 1,
+      "usmFileName": "link2_sapling-002.usm.bytes"
+    },
+    {
+      "index": 2,
+      "usmFileName": "link2_sapling-003.usm.bytes"
+    },
+    {
+      "index": 3,
+      "usmFileName": "link2_sapling-004.usm.bytes"
+    },
+    {
+      "index": 4,
+      "usmFileName": "link2_sapling-005.usm.bytes"
+    },
+    {
+      "index": 5,
+      "usmFileName": "link2_sapling-006.usm.bytes"
+    },
+    {
+      "index": 6,
+      "usmFileName": "link2_sapling-007.usm.bytes"
+    },
+    {
+      "index": 7,
+      "usmFileName": "link2_sapling-008.usm.bytes"
+    },
+    {
+      "index": 8,
+      "usmFileName": "link2_sapling-009.usm.bytes"
+    },
+    {
+      "index": 9,
+      "usmFileName": "link2_sapling-010.usm.bytes"
+    },
+    {
+      "index": 10,
+      "usmFileName": "link2_sapling-011.usm.bytes"
+    },
+    {
+      "index": 11,
+      "usmFileName": "link2_sapling-012.usm.bytes"
+    }
+  ]
+}
